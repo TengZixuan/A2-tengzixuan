@@ -1,0 +1,13 @@
+Generative AI Declaration
+========================
+
+I acknowledge that I have not knowingly used Generative AI to complete this
+assessment. I used AI tools only as a learning aid to help me understand the
+assessment requirements and the relevant programming concepts; I did not use
+Generative AI to write my solution code, to write the code comments, or to
+prepare my demonstration video.
+
+中文对照：
+本人确认在完成本作业过程中，并未在知情情况下使用生成式 AI 完成作业。
+我仅将 AI 工具作为学习辅助，用于理解作业要求和相关编程概念；未使用
+生成式 AI 编写解决方案代码、编写代码注释，或制作讲解视频。
