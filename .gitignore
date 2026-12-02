@@ -1,0 +1,11 @@
+# Compiled output
+out/
+
+# Runtime backup data (regenerated on run)
+data/*.csv
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
